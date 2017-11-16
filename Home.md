@@ -8,6 +8,7 @@ Welcome to the Bok development wiki!
 * [ ] More robust error handling with tracebacks
 * [ ] Interactive stepping debugger
 * [ ] Tests, either with ``pytest`` or ``hypothesis``
+* [ ] Command line interface for running scripts ``$ bok foo.bok``
 * [ ] Fix the ``import`` system
     - [ ] Diamond problem for multiple imports to the same module
     - [ ] Recursive/circular imports to the same module
