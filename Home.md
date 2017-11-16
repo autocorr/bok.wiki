@@ -1,7 +1,7 @@
 Welcome to the Bok development wiki!
 
 ### Roadmap
-* [ ] Test build procedure with ``setup.py``
+* [x] Test build procedure with ``setup.py``
 * [ ] Implement the local ``bok.config`` with ``ConfigParser``
 * [ ] Include a more complete interface to ``numpy``
 * [ ] Calling methods and attributes on python objects
