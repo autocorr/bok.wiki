@@ -1,18 +1,23 @@
 Welcome to the Bok development wiki!
 
-## Roadmap
+### Roadmap
 * [ ] Test build procedure with ``setup.py``
 * [ ] Implement the local ``bok.config`` with ``ConfigParser``
-* [ ] Completion for sub-words in the REPL
 * [ ] Include a more complete interface to ``numpy``
 * [ ] Calling methods and attributes on python objects
+* [ ] More robust error handling with tracebacks
+* [ ] Interactive stepping debugger
+* [ ] Tests, either with ``pytest`` or ``hypothesis``
 * [ ] Fix the ``import`` system
     - [ ] Diamond problem for multiple imports to the same module
     - [ ] Recursive/circular imports to the same module
-* [ ] Tests, either with ``pytest`` or ``hypothesis``
 * [ ] Documentation
     - [ ] Complete docstrings for builtin functions
     - [ ] Manual and reference documentation with ``sphinx``
-    - [ ] Help browser in the REPL
+* [ ] Interactive REPL improvements
+    - [ ] Command shortcuts with the F-keys (dump stack, repeat macro, help-browser, etc)
+    - [ ] Define macros like IPython to save typing
+    - [ ] Completion for sub-words, e.g. ``foo.b -> foo.bar``
+    - [ ] Interactive help-browser, like an ``info`` page for the docs
 
 
