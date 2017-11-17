@@ -6,11 +6,14 @@ Welcome to the Bok development wiki!
 * [ ] Include a more complete interface to `numpy`
     - [ ] array literals with {1 2 3}
     - [ ] calling attributes like @pi push to stack
+* [ ] Special purpose registers for python positional and keyword arguments
+    - [ ] ``:*`` for positional arguments
+    - [ ] ``:**`` for keyword arguments
 * [ ] Calling methods and attributes on python objects
     - [ ] syntax, leading ".", e.g. `{{1 2}} .T`
     - [ ] check if callable for methods/attributes
-    - [ ] dict's `[['a' 2] ['b' 3]] dict`
-    - [ ] set's  `[1 2 3 3] set`
+    - [ ] dictionaries `[['a' 2] ['b' 3]] dict`
+    - [ ] sets  `[1 2 3 3] set`
     - [ ] tuples `[1 2 3] tuple`
     - [ ] syntax or functions for grouping arguments, positional into a list and keywords into a dictionary. In general however, if functions need 3 or more arguments, it will not be simple for stack manipulation reasons. New words can be defined however to provide simple interfaces
 * [ ] Object system
