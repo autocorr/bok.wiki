@@ -3,6 +3,7 @@ Welcome to the Bok development wiki!
 ### Roadmap
 * [x] Test build procedure with `setup.py`
 * [ ] Implement the local `bok.config` with `ConfigParser`
+* [ ] Command line interface for running scripts `$ bok foo.bok`
 * [x] Include a more complete interface to `numpy`
     - [x] array literals with `{1 2 3}`
     - [x] calling attributes like `@pi` push to stack
@@ -23,7 +24,6 @@ Welcome to the Bok development wiki!
 * [ ] More descriptive error handling with tracebacks
 * [ ] Interactive stepping debugger
 * [ ] Tests, either with `pytest` or `hypothesis`
-* [ ] Command line interface for running scripts `$ bok foo.bok`
 * [ ] Fix the `import` system
     - [ ] Diamond problem for multiple imports to the same module
     - [ ] Recursive/circular imports to the same module
