@@ -4,7 +4,7 @@ Welcome to the Bok development wiki!
 * [x] Test build procedure with `setup.py`
 * [ ] Implement the local `bok.config` with `ConfigParser`
 * [ ] Include a more complete interface to `numpy`
-    - [ ] array literals with `{1 2 3}`
+    - [x] array literals with `{1 2 3}`
     - [ ] calling attributes like `@pi` push to stack
 * [ ] Special purpose registers for python positional and keyword arguments
     - [ ] `:*` for positional arguments
