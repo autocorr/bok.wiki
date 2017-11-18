@@ -16,17 +16,14 @@ Welcome to the Bok development wiki!
     - [ ] dictionaries `[['a' 2] ['b' 3]] dict`, `M['a' 2, 'b' 3]`
     - [x] sets  `[1 2 3 3] set`, `S[1 2 3 3]`
     - [x] tuples `[1 2 3] tuple`, `T[1 2 3]`
-    - [ ] syntax or functions for grouping arguments, positional into a list and keywords into a dictionary. In general however, if functions need 3 or more arguments, it will not be simple for stack manipulation reasons. New words can be defined however to provide simple interfaces
 * [ ] Object system
     - [ ] quoting a single word with `\foo` like Factor
     - [ ] default method `.clone` to take a word and gives it the name `\foo Bar.clone`
     - [ ] see the Factor [white-paper](http://factorcode.org/littledan/dls.pdf) for object system
-* [ ] More descriptive error handling with tracebacks
-* [ ] Interactive stepping debugger
+* [ ] Improved error handling
+    - [ ] More descriptive error handling with tracebacks
+    - [ ] Interactive stepping debugger
 * [ ] Tests, either with `pytest` or `hypothesis`
-* [ ] Fix the `import` system
-    - [ ] Diamond problem for multiple imports to the same module
-    - [ ] Recursive/circular imports to the same module
 * [ ] Documentation
     - [ ] Complete docstrings for builtin functions
     - [ ] Manual and reference documentation with `sphinx`
@@ -35,5 +32,7 @@ Welcome to the Bok development wiki!
     - [ ] Define macros like IPython to save typing
     - [ ] Completion for sub-words, e.g. `foo.b -> foo.bar`
     - [ ] Interactive help-browser, like an `info` page for the docs
-
+* [ ] Fix the `import` system
+    - [ ] Diamond problem for multiple imports to the same module
+    - [ ] Recursive/circular imports to the same module
 
